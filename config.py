@@ -1,11 +1,11 @@
 import os
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8209050922:AAF4QdQt4-L3yrlXEokHoeU8Kh1LL4OyRb8")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8026905447:AAHM-7JS3jdnKJrm0lUUlAVM_VqTdnQoSzo")
 
 # Multiple admins support
 ADMIN_IDS: list[int] = [
     int(x.strip()) 
-    for x in os.getenv("ADMIN_IDS", "1899208318,8045127644,515858240").split(",")
+    for x in os.getenv("ADMIN_IDS", "1899208318").split(",")
     if x.strip().isdigit()
 ]
 
